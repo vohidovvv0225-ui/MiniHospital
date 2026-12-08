@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "dgSpecHash": "n9gM0hUONoQ=",
+  "success": true,
+  "projectFilePath": "/Users/macbook/Desktop/MiniHospital/MiniHospital.API/MiniHospital.API.csproj",
+  "expectedPackageFiles": [
+    "/Users/macbook/.nuget/packages/dapper/2.1.100/dapper.2.1.100.nupkg.sha512",
+    "/Users/macbook/.nuget/packages/microsoft.aspnetcore.openapi/10.0.12/microsoft.aspnetcore.openapi.10.0.12.nupkg.sha512",
+    "/Users/macbook/.nuget/packages/microsoft.extensions.apidescription.server/10.0.0/microsoft.extensions.apidescription.server.10.0.0.nupkg.sha512",
+    "/Users/macbook/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/11.0.0/microsoft.extensions.dependencyinjection.abstractions.11.0.0.nupkg.sha512",
+    "/Users/macbook/.nuget/packages/microsoft.extensions.logging.abstractions/11.0.0/microsoft.extensions.logging.abstractions.11.0.0.nupkg.sha512",
+    "/Users/macbook/.nuget/packages/microsoft.openapi/2.12.0/microsoft.openapi.2.12.0.nupkg.sha512",
+    "/Users/macbook/.nuget/packages/npgsql/11.0.0/npgsql.11.0.0.nupkg.sha512",
+    "/Users/macbook/.nuget/packages/swashbuckle.aspnetcore/10.0.0/swashbuckle.aspnetcore.10.0.0.nupkg.sha512",
+    "/Users/macbook/.nuget/packages/swashbuckle.aspnetcore.swagger/10.0.0/swashbuckle.aspnetcore.swagger.10.0.0.nupkg.sha512",
+    "/Users/macbook/.nuget/packages/swashbuckle.aspnetcore.swaggergen/10.0.0/swashbuckle.aspnetcore.swaggergen.10.0.0.nupkg.sha512",
+    "/Users/macbook/.nuget/packages/swashbuckle.aspnetcore.swaggerui/10.0.0/swashbuckle.aspnetcore.swaggerui.10.0.0.nupkg.sha512",
+    "/Users/macbook/.nuget/packages/system.diagnostics.diagnosticsource/11.0.0/system.diagnostics.diagnosticsource.11.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
