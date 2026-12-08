@@ -2,4 +2,5 @@
   <Project Path="ConsoleApp/ConsoleApp.csproj" />
   <Project Path="Domain/Domain.csproj" />
   <Project Path="Infrastructure/Infrastructure.csproj" />
+  <Project Path="MiniHospital.API/MiniHospital.API.csproj" />
 </Solution>
